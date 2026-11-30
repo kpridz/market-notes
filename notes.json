@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "European shares edged higher this morning, with the STOXX 600 up about 0.2% to a one-week high and Germany's DAX up around 0.3%, while the FTSE 100 was little changed, up about 0.1%. Technology stocks led the gains as worries about artificial intelligence eased, but housebuilder Vistry plunged around 60% after warning of a bigger loss and launching a £500 million share sale. Ahead of the US open at 2:30pm, Nasdaq futures were up roughly 0.8% and S&P 500 futures about 0.4%, building on the S&P 500's best week since April 2025. Investors are now looking to this week's US jobs figures, with markets expecting the Federal Reserve to raise interest rates in December, which could weigh on shares if the data run hot.",
-  "updated": "2026-11-30T13:52:00+00:00"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "Global shares had a mixed Monday. By early afternoon in New York, US shares were higher, with the S&P 500 up about 0.7% and the tech-heavy Nasdaq up about 1.3%, as chip and memory-chip makers led a rebound that built on last week's strong gains. Software companies fell, though, after comments from the boss of AI firm Anthropic about AI replacing outside software. In Europe the FTSE 100 ended roughly flat and Germany's DAX slipped about 0.3%, as cooler German inflation pushed the euro down. The dollar strengthened, with the pound down about 0.5% to around $1.30, and investors are now focused on Friday's US jobs report ahead of a widely expected Fed interest rate rise in December.",
+  "updated": "2026-11-30T18:49:30+00:00"
 }
