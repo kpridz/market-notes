@@ -1,7 +1,7 @@
 {
- "date": "2026-11-27",
- "slot": "eod",
- "label": "End of day",
- "text": "Shares rose around the world today as AI and chip stocks bounced back after falls earlier in the week. In a shortened post-Thanksgiving session, US shares gained: the S&P 500 was up roughly 1.7% and the big tech-heavy Nasdaq 100 about 2.7%, with memory-chip makers such as Micron jumping. In Europe the FTSE 100 and Germany's DAX were both up about 0.7% in early trading, Asian markets rallied strongly, and oil prices rose on Middle East tensions.",
- "updated": "2026-11-27T18:59:16Z"
+  "date": "2026-11-30",
+  "slot": "pm",
+  "label": "2pm",
+  "text": "European shares edged higher this morning, with the STOXX 600 up about 0.2% to a one-week high and Germany's DAX up around 0.3%, while the FTSE 100 was little changed, up about 0.1%. Technology stocks led the gains as worries about artificial intelligence eased, but housebuilder Vistry plunged around 60% after warning of a bigger loss and launching a £500 million share sale. Ahead of the US open at 2:30pm, Nasdaq futures were up roughly 0.8% and S&P 500 futures about 0.4%, building on the S&P 500's best week since April 2025. Investors are now looking to this week's US jobs figures, with markets expecting the Federal Reserve to raise interest rates in December, which could weigh on shares if the data run hot.",
+  "updated": "2026-11-30T13:52:00+00:00"
 }
