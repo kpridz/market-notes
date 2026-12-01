@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-30",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "Global shares had a mixed Monday. By early afternoon in New York, US shares were higher, with the S&P 500 up about 0.7% and the tech-heavy Nasdaq up about 1.3%, as chip and memory-chip makers led a rebound that built on last week's strong gains. Software companies fell, though, after comments from the boss of AI firm Anthropic about AI replacing outside software. In Europe the FTSE 100 ended roughly flat and Germany's DAX slipped about 0.3%, as cooler German inflation pushed the euro down. The dollar strengthened, with the pound down about 0.5% to around $1.30, and investors are now focused on Friday's US jobs report ahead of a widely expected Fed interest rate rise in December.",
-  "updated": "2026-11-30T18:49:30+00:00"
+  "date": "2026-12-01",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares ended November on a stronger note on Monday, with the S&P 500 up about 0.6% and the tech-heavy Nasdaq up about 1.4%, led by AI and memory-chip stocks. Even so, both indexes fell over the month as a whole, the S&P 500 by about 3% and the Nasdaq by almost 4%. In Asia this morning the picture was mixed: Japan's Nikkei rose about 0.4% and South Korea's Kospi more than 2%, while Hong Kong's Hang Seng slipped about 0.9% and mainland Chinese shares fell about 0.5%. US stock futures are edging up about 0.3%. Later today the US publishes job openings figures at 3pm UK time, ahead of Friday's jobs report, which investors are watching for clues on the Federal Reserve's next interest rate decision on 9 December.",
+  "updated": "2026-12-01T07:48:45Z"
 }
