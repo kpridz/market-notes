@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "European shares started December higher, with the FTSE 100 and Germany's DAX both up about 0.7% in early trading and Italy's market up nearly 0.9%. The gains came from a rebound in technology and industrial shares, helped by a recovery in AI-related stocks around the world and record November exports from South Korea. Hong Kong shares were weaker overnight, down about 0.8%, after a US warning about the risks of doing business in China. US stock futures were up slightly, about 0.1% to 0.2%, ahead of the 2:30pm open, with attention on Nvidia boss Jensen Huang testifying to Congress today. Investors are also watching eurozone inflation figures and a US factory survey, while US bond yields close to 5% and talk of a Federal Reserve rate rise remain a worry for shares.",
-  "updated": "2026-12-01T13:48:50Z"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "Global shares rose on the first day of December as investors tried to recover from the worst November for US stocks since 2008. By the London close the S&P 500 was up about 0.7% and the tech-heavy Nasdaq about 1.1%, led by AI-related shares including Nvidia, though US government bond yields climbing to about 5.05% kept worries about higher interest rates alive. In London the FTSE 100 gained about 0.8% to a two-week high, lifted by mining companies as copper rose, and by banks. Germany's DAX and France's CAC 40 rose about 0.7% to 0.8% after eurozone inflation slowed more than expected. The rebound helps global and US share funds, but interest rate decisions due later this month, including the Federal Reserve on 9 December, remain the main thing markets are watching.",
+  "updated": "2026-12-01T18:49:01Z"
 }
