@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
-  "slot": "am",
-  "label": "8am, overnight",
-  "text": "US shares ended November on a stronger note on Monday, with the S&P 500 up about 0.6% and the tech-heavy Nasdaq up about 1.4%, led by AI and memory-chip stocks. Even so, both indexes fell over the month as a whole, the S&P 500 by about 3% and the Nasdaq by almost 4%. In Asia this morning the picture was mixed: Japan's Nikkei rose about 0.4% and South Korea's Kospi more than 2%, while Hong Kong's Hang Seng slipped about 0.9% and mainland Chinese shares fell about 0.5%. US stock futures are edging up about 0.3%. Later today the US publishes job openings figures at 3pm UK time, ahead of Friday's jobs report, which investors are watching for clues on the Federal Reserve's next interest rate decision on 9 December.",
-  "updated": "2026-12-01T07:48:45Z"
+  "slot": "pm",
+  "label": "2pm",
+  "text": "European shares started December higher, with the FTSE 100 and Germany's DAX both up about 0.7% in early trading and Italy's market up nearly 0.9%. The gains came from a rebound in technology and industrial shares, helped by a recovery in AI-related stocks around the world and record November exports from South Korea. Hong Kong shares were weaker overnight, down about 0.8%, after a US warning about the risks of doing business in China. US stock futures were up slightly, about 0.1% to 0.2%, ahead of the 2:30pm open, with attention on Nvidia boss Jensen Huang testifying to Congress today. Investors are also watching eurozone inflation figures and a US factory survey, while US bond yields close to 5% and talk of a Federal Reserve rate rise remain a worry for shares.",
+  "updated": "2026-12-01T13:48:50Z"
 }
