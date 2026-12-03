@@ -1,1 +1,7 @@
-{"date": "2026-12-03", "slot": "pm", "label": "2pm", "text": "UK and European shares edged up this morning, with the FTSE 100 about 0.2% higher after closing at a record yesterday, helped by defence companies and drugmaker GSK, while a profit warning from Berkeley weighed on housebuilders. Germany's DAX was up about 0.5% and the wider European STOXX 600 about 0.3%, led by industrial and technology shares. US stock futures pointed lower ahead of the 2:30pm open, with S&P 500 futures down about 0.7% and Nasdaq futures about 0.6%, as chip shares slipped before Nvidia boss Jensen Huang testifies to US lawmakers and investors weigh the chance of higher US interest rates. The pound was slightly weaker at around $1.30, and UK services activity in November came in stronger than expected.", "updated": "2026-12-03T13:48:57+00:00"}
+{
+  "date": "2026-12-03",
+  "slot": "eod",
+  "label": "End of day",
+  "text": "European shares ended almost flat today, with the FTSE 100, Germany's DAX and the wider STOXX 600 all within about 0.1% of yesterday's close. Chip makers and defence companies rose, but banks and payment firms fell after US security agencies urged a faster move to stronger encryption, a worry that also sent bitcoin down roughly 10%. In New York by midday, the S&P 500 was roughly flat while the Nasdaq edged up about 0.3%, as cybersecurity and chip shares jumped and Nvidia slipped during its boss's Senate hearing. US 10-year bond yields stayed high at about 5.1%, with interest rate rises from the US Federal Reserve and European Central Bank widely expected next week. Overall it was a quiet day for global shares, with tech gains offsetting weakness in financials.",
+  "updated": "2026-12-03T18:55:00+00:00"
+}
