@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "European shares ended almost flat today, with the FTSE 100, Germany's DAX and the wider STOXX 600 all within about 0.1% of yesterday's close. Chip makers and defence companies rose, but banks and payment firms fell after US security agencies urged a faster move to stronger encryption, a worry that also sent bitcoin down roughly 10%. In New York by midday, the S&P 500 was roughly flat while the Nasdaq edged up about 0.3%, as cybersecurity and chip shares jumped and Nvidia slipped during its boss's Senate hearing. US 10-year bond yields stayed high at about 5.1%, with interest rate rises from the US Federal Reserve and European Central Bank widely expected next week. Overall it was a quiet day for global shares, with tech gains offsetting weakness in financials.",
-  "updated": "2026-12-03T18:55:00+00:00"
+  "date": "2026-12-07",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares fell on Friday, with the S&P 500 down about 1.5% and the tech-heavy Nasdaq down about 2.4%, after chipmaker Nvidia dropped nearly 8%. Nvidia said it had missed a deadline to file its quarterly report because of weak internal financial controls, and its boss faces scrutiny over national security concerns. Asian markets were mostly lower overnight on caution over AI shares, with Japan's Nikkei down about 0.4% and Shanghai down about 0.9%, while Hong Kong rose about 0.5%. US stock futures were little changed and oil rose more than 1%. The main event this week is the US Federal Reserve meeting, where an interest rate rise is widely expected to tackle high inflation, so big US tech firms and rates stay in focus.",
+  "updated": "2026-12-07T07:52:00+00:00"
 }
