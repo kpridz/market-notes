@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "slot": "am",
-  "label": "8am, overnight",
-  "text": "US shares fell again on Monday, with the S&P 500 down about 1% and the tech-heavy Nasdaq down about 1.5%. Nvidia dropped nearly 6% after delaying its quarterly report, Tesla slid about 10% after ending merger talks with SpaceX, and doubts grew over whether heavy AI spending will pay off. Asian markets shrugged off early losses overnight, with Japan's Nikkei and Hong Kong's Hang Seng edging up about half a percent, and US stock futures pointed higher. The US Federal Reserve begins its last meeting of the year today, and a rise in interest rates is widely expected on Wednesday because inflation is well above target. Big US tech firms, the Fed and Thursday's US inflation figures are the main things to watch for global and US shares this week.",
-  "updated": "2026-12-08T07:55:00+00:00"
+  "slot": "pm",
+  "label": "2pm",
+  "text": "UK shares were roughly flat by late morning, with the FTSE 100 close to its record high as gains in banks and miners offset falls in consumer goods companies such as British American Tobacco. Europe did a little better, with the wider STOXX 600 up about 0.4% and France's CAC 40 up about 0.3%, helped by lower oil prices after the International Energy Agency forecast a supply surplus. Chip stocks bounced after two days of losses driven by AI worries and Nvidia's reporting problems. US futures pointed to a firmer open, with S&P 500 futures up about 0.4% to 0.5% and Nasdaq futures up about 0.7% to 0.9%. Investors remain cautious ahead of Wednesday's US Federal Reserve decision, where an interest rate rise is widely expected.",
+  "updated": "2026-12-08T13:55:00+00:00"
 }
