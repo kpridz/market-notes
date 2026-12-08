@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "UK shares were roughly flat by late morning, with the FTSE 100 close to its record high as gains in banks and miners offset falls in consumer goods companies such as British American Tobacco. Europe did a little better, with the wider STOXX 600 up about 0.4% and France's CAC 40 up about 0.3%, helped by lower oil prices after the International Energy Agency forecast a supply surplus. Chip stocks bounced after two days of losses driven by AI worries and Nvidia's reporting problems. US futures pointed to a firmer open, with S&P 500 futures up about 0.4% to 0.5% and Nasdaq futures up about 0.7% to 0.9%. Investors remain cautious ahead of Wednesday's US Federal Reserve decision, where an interest rate rise is widely expected.",
-  "updated": "2026-12-08T13:55:00+00:00"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "Global shares were mostly quiet on Tuesday as investors waited for Wednesday's US Federal Reserve decision, where a quarter-point interest rate rise is widely expected because inflation remains stubborn. The FTSE 100 slipped about 0.2%, dragged down by retailers after weak November sales figures, while Germany's DAX fell about 0.2% and France's CAC about 0.4%. On Wall Street the S&P 500, Nasdaq and Dow were roughly flat by midday US time, as chip stocks tried to recover from AI spending worries and Tesla fell further after its SpaceX merger talks collapsed. US bond yields eased to just under 5%, oil fell and the pound edged up to about $1.30. The Fed's hints about future rate rises may matter more for shares than the decision itself.",
+  "updated": "2026-12-08T18:48:00+00:00"
 }
