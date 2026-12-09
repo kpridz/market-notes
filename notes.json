@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
-  "slot": "am",
-  "label": "8am, overnight",
-  "text": "US shares rose on Tuesday, with the S&P 500 up about 0.5% and the Nasdaq up about 0.8% as tech stocks bounced ahead of the US Federal Reserve's decision, though Tesla fell after merger talks with SpaceX collapsed. Asia did not follow overnight: Japan's Nikkei fell about 1%, Hong Kong's Hang Seng about 0.7% and Shanghai about 0.3%, led by chip makers, on fresh doubts about Nvidia and AI spending. US share futures slipped, with Nvidia's delayed quarterly filing due today. The big event is tonight's Fed decision, where a quarter-point interest rate rise is widely expected and investors will watch for hints of more. A tougher Fed plus AI worries could weigh on US and global shares, which lean heavily on big US tech firms.",
-  "updated": "2026-12-09T07:48:16Z"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "Markets were mostly calm on Wednesday as investors waited for the US Federal Reserve's decision this evening, where a quarter-point interest rate rise is widely expected. In London the FTSE 100 rose about 0.2%, helped by a 22% jump in Melrose after a takeover offer, while Germany's DAX and France's CAC 40 each gained about 0.8% and Europe as a whole rose about 0.4%, led by defence and bank shares. In New York the S&P 500 was down about 0.2% at midday and the tech-heavy Nasdaq 100 was roughly flat. The pound edged up to about $1.30, Brent oil rose to about $90 a barrel and US 10-year bond yields held near 5%. The Fed's decision and outlook for 2027, plus US inflation figures on Thursday, are the next big tests for global and US shares.",
+  "updated": "2026-12-09T18:55:00Z"
 }
