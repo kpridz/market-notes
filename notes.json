@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "Global shares were mostly quiet on Tuesday as investors waited for Wednesday's US Federal Reserve decision, where a quarter-point interest rate rise is widely expected because inflation remains stubborn. The FTSE 100 slipped about 0.2%, dragged down by retailers after weak November sales figures, while Germany's DAX fell about 0.2% and France's CAC about 0.4%. On Wall Street the S&P 500, Nasdaq and Dow were roughly flat by midday US time, as chip stocks tried to recover from AI spending worries and Tesla fell further after its SpaceX merger talks collapsed. US bond yields eased to just under 5%, oil fell and the pound edged up to about $1.30. The Fed's hints about future rate rises may matter more for shares than the decision itself.",
-  "updated": "2026-12-08T18:48:00+00:00"
+  "date": "2026-12-09",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares rose on Tuesday, with the S&P 500 up about 0.5% and the Nasdaq up about 0.8% as tech stocks bounced ahead of the US Federal Reserve's decision, though Tesla fell after merger talks with SpaceX collapsed. Asia did not follow overnight: Japan's Nikkei fell about 1%, Hong Kong's Hang Seng about 0.7% and Shanghai about 0.3%, led by chip makers, on fresh doubts about Nvidia and AI spending. US share futures slipped, with Nvidia's delayed quarterly filing due today. The big event is tonight's Fed decision, where a quarter-point interest rate rise is widely expected and investors will watch for hints of more. A tougher Fed plus AI worries could weigh on US and global shares, which lean heavily on big US tech firms.",
+  "updated": "2026-12-09T07:48:16Z"
 }
