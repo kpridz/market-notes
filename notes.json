@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
-  "slot": "am",
-  "label": "8am, overnight",
-  "text": "US shares ended Wednesday almost unchanged, with the S&P 500 flat and the Nasdaq up about 0.2%, after the Federal Reserve raised interest rates by a quarter point to 4–4.25% to fight stubbornly high inflation. The mood soured overnight as investors focused on the Fed's signal that more rises are likely next year, and on worries raised by Nvidia's delayed quarterly filing. US stock futures fell, with S&P 500 futures down about 0.5% to 1% and Nasdaq futures down about 1%. Asia held up better: Japan's Nikkei rose about 0.9%, South Korea about 2% and Shanghai about 1%, while Hong Kong was roughly flat. Today's big test is the US inflation report at 1:30pm UK time, which matters for US and global shares.",
-  "updated": "2026-12-10T07:52:00Z"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "Global shares fell on Thursday as investors digested the US Federal Reserve's interest rate rise to 4–4.25% and its signal of more rises next year. In London the FTSE 100 closed down about 0.9%, slipping from Wednesday's record, as banks, energy firms and miners fell and traders bet the Bank of England will raise rates next week too. A stronger dollar pushed down gold, silver and copper. On Wall Street, by late morning in New York, the S&P 500 was down about 1.6% and the Nasdaq about 1.5%, as US inflation stayed sticky and Nvidia slipped ahead of its boss's hearing in Congress. That points to a weaker day for global and US share funds.",
+  "updated": "2026-12-10T18:51:24Z"
 }
