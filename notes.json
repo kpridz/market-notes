@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-09",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "Markets were mostly calm on Wednesday as investors waited for the US Federal Reserve's decision this evening, where a quarter-point interest rate rise is widely expected. In London the FTSE 100 rose about 0.2%, helped by a 22% jump in Melrose after a takeover offer, while Germany's DAX and France's CAC 40 each gained about 0.8% and Europe as a whole rose about 0.4%, led by defence and bank shares. In New York the S&P 500 was down about 0.2% at midday and the tech-heavy Nasdaq 100 was roughly flat. The pound edged up to about $1.30, Brent oil rose to about $90 a barrel and US 10-year bond yields held near 5%. The Fed's decision and outlook for 2027, plus US inflation figures on Thursday, are the next big tests for global and US shares.",
-  "updated": "2026-12-09T18:55:00Z"
+  "date": "2026-12-10",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares ended Wednesday almost unchanged, with the S&P 500 flat and the Nasdaq up about 0.2%, after the Federal Reserve raised interest rates by a quarter point to 4–4.25% to fight stubbornly high inflation. The mood soured overnight as investors focused on the Fed's signal that more rises are likely next year, and on worries raised by Nvidia's delayed quarterly filing. US stock futures fell, with S&P 500 futures down about 0.5% to 1% and Nasdaq futures down about 1%. Asia held up better: Japan's Nikkei rose about 0.9%, South Korea about 2% and Shanghai about 1%, while Hong Kong was roughly flat. Today's big test is the US inflation report at 1:30pm UK time, which matters for US and global shares.",
+  "updated": "2026-12-10T07:52:00Z"
 }
