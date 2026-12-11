@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-10",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "Global shares fell on Thursday as investors digested the US Federal Reserve's interest rate rise to 4–4.25% and its signal of more rises next year. In London the FTSE 100 closed down about 0.9%, slipping from Wednesday's record, as banks, energy firms and miners fell and traders bet the Bank of England will raise rates next week too. A stronger dollar pushed down gold, silver and copper. On Wall Street, by late morning in New York, the S&P 500 was down about 1.6% and the Nasdaq about 1.5%, as US inflation stayed sticky and Nvidia slipped ahead of its boss's hearing in Congress. That points to a weaker day for global and US share funds.",
-  "updated": "2026-12-10T18:51:24Z"
+  "date": "2026-12-11",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "Wall Street had a very bad day on Thursday: the S&P 500 fell about 2.9% and the tech-heavy Nasdaq about 3%, after the US Federal Reserve raised interest rates and signalled more rises next year, with US inflation at 3.7%. Worries about how the huge spending on AI data centres will be paid for added to the pressure, after some planned projects were paused. Asian markets followed overnight, with Japan's Nikkei down about 3.5%, South Korea down about 5% and Hong Kong down about 1%. US futures point to further falls of around 0.5% for the S&P 500 and nearly 1% for the Nasdaq. UK October growth figures are out this morning, and global and US shares look set for another weak start.",
+  "updated": "2026-12-11T07:55:00+00:00"
 }
