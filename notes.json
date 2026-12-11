@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
-  "slot": "am",
-  "label": "8am, overnight",
-  "text": "Wall Street had a very bad day on Thursday: the S&P 500 fell about 2.9% and the tech-heavy Nasdaq about 3%, after the US Federal Reserve raised interest rates and signalled more rises next year, with US inflation at 3.7%. Worries about how the huge spending on AI data centres will be paid for added to the pressure, after some planned projects were paused. Asian markets followed overnight, with Japan's Nikkei down about 3.5%, South Korea down about 5% and Hong Kong down about 1%. US futures point to further falls of around 0.5% for the S&P 500 and nearly 1% for the Nasdaq. UK October growth figures are out this morning, and global and US shares look set for another weak start.",
-  "updated": "2026-12-11T07:55:00+00:00"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "Wall Street bounced back on Friday after Thursday's sell-off of about 3%, with the S&P 500 up roughly 0.5% to 1% and the Nasdaq up about 1% to 1.5% in afternoon trading, as chip and AI shares such as Micron recovered. US inflation for November came in as expected at 3.7%, and US bond yields eased slightly. Oil fell more than 5% on hopes of easing tension with Iran, which weighed on energy shares. Europe closed lower as it caught up with Thursday's US fall: the FTSE 100 lost about 0.8%, Germany's DAX about 1.4% and the wider European market about 1%, with UK banks also hit after the UK economy stalled in October. For global and US shares, it was a partial recovery from Thursday's losses.",
+  "updated": "2026-12-11T18:51:10+00:00"
 }
