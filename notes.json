@@ -1,1 +1,7 @@
-{"date": "2026-12-14", "slot": "eod", "label": "End of day", "text": "Shares lost their early momentum on Monday as worries about higher interest rates returned ahead of a busy week of central bank decisions. In Europe, the FTSE 100 closed about 0.3% lower with banks such as HSBC and Barclays falling, while Germany's DAX edged up about 0.2% and France's CAC slipped about 0.2%. On Wall Street, the S&P 500 was down about 0.4% by midday after rising almost 1% early on, and the Nasdaq was off about 0.2%, with bank shares weighed down by fears that high rates will slow borrowing. Oil recovered slightly from four-month lows and US 10-year borrowing costs eased to about 4.84%. Oracle's results after the US close are seen as a test for AI-related shares.", "updated": "2026-12-14T18:51:54+00:00"}
+{
+  "date": "2026-12-15",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares fell on Monday, with the S&P 500 and Nasdaq both down about 1.2%, as investors sold AI-linked and bank stocks again and data-centre names dropped sharply late in the day. Asia followed lower overnight: Japan's Nikkei slipped about 0.8%, Hong Kong's Hang Seng about 1% and South Korea's Kospi more than 2%, while Shanghai was roughly flat after weak Chinese shopping and investment figures. Worries about how AI spending will be paid for, plus growing bets on US interest rate rises next year, are weighing on tech-heavy markets and have lifted the dollar near a 21-month high. US stock futures edged up early. Today brings a US wholesale inflation report, with US retail sales on Wednesday and interest rate decisions in Britain, Europe and Japan later this week.",
+  "updated": "2026-12-15T07:51:02Z"
+}
