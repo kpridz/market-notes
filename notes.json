@@ -1,7 +1,1 @@
-{
-  "date": "2026-12-16",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "UK and European shares are lower at lunchtime, with the FTSE 100 down about 0.7% to 1%, Germany's DAX down about 0.8% and France's CAC 40 down about 1.1%. UK inflation held at 3.6% in November, slightly below forecasts, which trimmed bets on a Bank of England rate rise tomorrow and pushed the pound down about 0.6% to around $1.28. Slowing business activity, falls in banks such as HSBC and a firmer dollar also weighed, leaving European shares on a fifth day of losses. US futures pointed higher this morning after the S&P 500 fell 1.3% yesterday to its lowest since April on AI worries. US retail sales figures land at 2:30pm UK, as Wall Street opens, and could set the tone for US and global shares.",
-  "updated": "2026-12-16T13:55:00+00:00"
-}
+{"date": "2026-12-16", "slot": "eod", "label": "End of day", "text": "European shares fell for a fifth day, with the FTSE 100 closing about 1% lower, Germany's DAX down about 1.3% and France's CAC 40 down about 1.4%. Banks led the falls after HSBC dropped about 2% on an accounting change, while weak UK business activity and inflation holding at 3.6% kept investors cautious ahead of tomorrow's Bank of England interest rate decision. The pound slipped to around $1.27. US shares bounced back after two days of losses, with the Nasdaq up about 1% and the S&P 500 up about 0.5% in early trading, led by chipmakers such as Nvidia and Micron. US retail sales were flat in November, as expected, and the tech rebound eased some of this week's AI worries for US and global shares.", "updated": "2026-12-16T18:58:00+00:00"}
