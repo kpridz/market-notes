@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "slot": "am",
-  "label": "8am, overnight",
-  "text": "US shares had their best day in weeks on Wednesday, with the S&P 500 up about 1.2% and the Nasdaq up about 1.5%, as better-than-expected results from Oracle and a large chip deal between Apple and Micron revived hopes for the AI boom. Asia followed, with Japan's Nikkei up as much as 2.7% and Taiwan and South Korea rising strongly, although Hong Kong's Hang Seng slipped. US stock futures were around 0.6% higher, oil rose about 2% and the dollar eased slightly from a 21-month high. Today the Bank of England and the European Central Bank announce interest rate decisions, with rises expected, though the UK move is less certain after softer inflation figures. Japan's central bank decides on Friday, so these meetings could set the tone for global and US shares into the weekend.",
-  "updated": "2026-12-17T07:55:00Z"
+  "slot": "pm",
+  "label": "2pm",
+  "text": "UK and European shares are recovering today after Wednesday's fall, with the FTSE 100 up about 0.6%, Germany's DAX up about 1.2% and the wider European Stoxx 600 up about 1%. The Bank of England surprised markets by holding interest rates at 4% in a close 5 to 4 vote, after weak UK figures on jobs, wages and business activity, though it said a rise in February is still possible. The pound slipped slightly after the decision, to about $1.27. US stock futures point to a strong start at 2:30pm, with S&P 500 futures up about 1.3% and Nasdaq futures up about 1.9%, led by technology shares. The European Central Bank was also due to announce its own rate decision at 1:15pm, with a rise widely expected.",
+  "updated": "2026-12-17T13:55:00Z"
 }
