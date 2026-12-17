@@ -1,1 +1,7 @@
-{"date": "2026-12-16", "slot": "eod", "label": "End of day", "text": "European shares fell for a fifth day, with the FTSE 100 closing about 1% lower, Germany's DAX down about 1.3% and France's CAC 40 down about 1.4%. Banks led the falls after HSBC dropped about 2% on an accounting change, while weak UK business activity and inflation holding at 3.6% kept investors cautious ahead of tomorrow's Bank of England interest rate decision. The pound slipped to around $1.27. US shares bounced back after two days of losses, with the Nasdaq up about 1% and the S&P 500 up about 0.5% in early trading, led by chipmakers such as Nvidia and Micron. US retail sales were flat in November, as expected, and the tech rebound eased some of this week's AI worries for US and global shares.", "updated": "2026-12-16T18:58:00+00:00"}
+{
+  "date": "2026-12-17",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares had their best day in weeks on Wednesday, with the S&P 500 up about 1.2% and the Nasdaq up about 1.5%, as better-than-expected results from Oracle and a large chip deal between Apple and Micron revived hopes for the AI boom. Asia followed, with Japan's Nikkei up as much as 2.7% and Taiwan and South Korea rising strongly, although Hong Kong's Hang Seng slipped. US stock futures were around 0.6% higher, oil rose about 2% and the dollar eased slightly from a 21-month high. Today the Bank of England and the European Central Bank announce interest rate decisions, with rises expected, though the UK move is less certain after softer inflation figures. Japan's central bank decides on Friday, so these meetings could set the tone for global and US shares into the weekend.",
+  "updated": "2026-12-17T07:55:00Z"
+}
