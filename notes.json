@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "UK and European shares are recovering today after Wednesday's fall, with the FTSE 100 up about 0.6%, Germany's DAX up about 1.2% and the wider European Stoxx 600 up about 1%. The Bank of England surprised markets by holding interest rates at 4% in a close 5 to 4 vote, after weak UK figures on jobs, wages and business activity, though it said a rise in February is still possible. The pound slipped slightly after the decision, to about $1.27. US stock futures point to a strong start at 2:30pm, with S&P 500 futures up about 1.3% and Nasdaq futures up about 1.9%, led by technology shares. The European Central Bank was also due to announce its own rate decision at 1:15pm, with a rise widely expected.",
-  "updated": "2026-12-17T13:55:00Z"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "Global shares bounced strongly on Thursday, led by US technology and chip companies. By early afternoon in New York the S&P 500 was up about 2.8% and the Nasdaq about 3.7%, helped by hopes of more chip sales to China, strong demand for AI chips and a jump of around 8% in Nvidia. In London the FTSE 100 rose about 0.9% after the Bank of England unexpectedly held interest rates at 4% in a close 5 to 4 vote, with UK inflation also slightly below forecast at 3.6%. Oil rose about 3% to 4%, and the 10-year US government bond yield edged up to nearly 5%. The rebound lifts global and US funds that hold a lot of big American tech companies, though US markets had not yet closed.",
+  "updated": "2026-12-17T18:55:00Z"
 }
