@@ -1,7 +1,1 @@
-{
-  "date": "2026-12-18",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "UK and European shares are higher at lunchtime, with the FTSE 100 up about 0.4% and Germany's DAX and France's CAC 40 up between 0.5% and 0.7%. Tech and oil shares led the way: AI-related stocks bounced on reports of a large new financing deal to buy Nvidia chips, while oil rose on reports of attacks on tankers, putting Brent on track for a weekly gain of more than 5%. US stock futures are mixed ahead of the 2:30pm open after Thursday's big rally, with Nasdaq futures down about 0.25% as Micron and Nike slipped after their results. The pound edged up to around $1.28. Many US options and futures contracts expire today, which could make trading choppier for US and global shares.",
-  "updated": "2026-12-18T13:52:00Z"
-}
+{"date": "2026-12-18", "slot": "eod", "label": "End of day", "text": "Shares rose again on Friday after Thursday's big rally, when the S&P 500 jumped about 3% and the Nasdaq about 4% on hopes that weak US factory and housing figures would stop the Federal Reserve raising rates further. By London's close the S&P 500 was up about 1.3%, the Dow 1.5% and the Nasdaq 1.2%, helped by better-than-expected US consumer confidence, even though chip maker Micron fell about 10% on a disappointing sales forecast. The FTSE 100 gained about 0.8%, lifted by oil companies as Brent crude rose above $90 a barrel on Middle East supply worries, though it still ended the week about 1% lower. The main worry is the US 10-year government bond yield, close to 5%, which makes borrowing dearer and can weigh on share prices.", "updated": "2026-12-18T18:51:00Z"}
