@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "Global shares bounced strongly on Thursday, led by US technology and chip companies. By early afternoon in New York the S&P 500 was up about 2.8% and the Nasdaq about 3.7%, helped by hopes of more chip sales to China, strong demand for AI chips and a jump of around 8% in Nvidia. In London the FTSE 100 rose about 0.9% after the Bank of England unexpectedly held interest rates at 4% in a close 5 to 4 vote, with UK inflation also slightly below forecast at 3.6%. Oil rose about 3% to 4%, and the 10-year US government bond yield edged up to nearly 5%. The rebound lifts global and US funds that hold a lot of big American tech companies, though US markets had not yet closed.",
-  "updated": "2026-12-17T18:55:00Z"
+  "date": "2026-12-18",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares had their best day in weeks on Thursday: the S&P 500 rose about 3% and the Nasdaq more than 4%, as chip makers led by Nvidia bounced back on reports of new AI chip deals. Some of that faded overnight after Micron's sales forecast disappointed investors, sending its shares down about 7% after hours and Nasdaq futures roughly 1% lower. The Bank of Japan raised interest rates to 1.5%, its highest in 31 years, and said more rises are likely; Japan's Nikkei still gained about 1%, Hong Kong rose about 0.5% and Shanghai slipped 0.2%. On Thursday the Bank of England held rates at 4% while the European Central Bank raised them. Futures point to a softer start for US shares today after the big rally.",
+  "updated": "2026-12-18T07:51:40Z"
 }
