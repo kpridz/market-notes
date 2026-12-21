@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "UK and European shares made modest moves this morning in thin pre-Christmas trading. The FTSE 100 was roughly flat, held back by its heavy weighting in energy, banks and defensive companies, while Germany's DAX rose about 0.7% and France's CAC about 0.6%. US stock futures pointed higher ahead of the 2:30pm open, after a strong tech-led rally late last week. The pound was flat at about $1.28, and investors are focused on Wednesday's US inflation figures, with markets expecting the Federal Reserve may raise interest rates in January. In London, defence shares rose while copper miner Anglo American fell after one of its Chilean mines was halted.",
-  "updated": "2026-12-21T13:55:00Z"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "UK and US shares rose on Monday at the start of the short Christmas week. The FTSE 100 closed about 0.6% higher, led by defence companies after industry leaders urged new EU funding, and by oil companies as attacks on tankers and Saudi facilities pushed US crude up to around $81 a barrel. On Wall Street, the S&P 500 was up about 0.6% and the Nasdaq about 0.4% by early afternoon, helped by AI-linked shares, with a new US bill tightening chip exports to China largely shrugged off. Against that, the US 10-year bond yield climbed back above 5%, which can weigh on share prices. Investors now look to Wednesday's US growth and inflation figures.",
+  "updated": "2026-12-21T18:55:00Z"
 }
