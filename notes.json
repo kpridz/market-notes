@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-21",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "UK and US shares rose on Monday at the start of the short Christmas week. The FTSE 100 closed about 0.6% higher, led by defence companies after industry leaders urged new EU funding, and by oil companies as attacks on tankers and Saudi facilities pushed US crude up to around $81 a barrel. On Wall Street, the S&P 500 was up about 0.6% and the Nasdaq about 0.4% by early afternoon, helped by AI-linked shares, with a new US bill tightening chip exports to China largely shrugged off. Against that, the US 10-year bond yield climbed back above 5%, which can weigh on share prices. Investors now look to Wednesday's US growth and inflation figures.",
-  "updated": "2026-12-21T18:55:00Z"
+  "date": "2026-12-22",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares rose on Monday, with the S&P 500 up about 0.7% and the Nasdaq up about 0.5%, a fourth day of gains led by a rebound in AI and big tech names such as Apple, Microsoft and Broadcom. Asia was weaker overnight: chip stocks fell about 3% as investors moved out of semiconductors after the US Congress passed a law tightening China's access to AI chips, dragging South Korea lower, while Japan was little changed, Hong Kong edged up about 0.2% and Shanghai slipped about 0.5%. US stock futures are roughly flat this morning. The 10-year US government bond yield is holding near 5% and oil is steady, which keeps worries about inflation and interest rates alive. Today brings US consumer confidence figures at 3pm UK time, ahead of Wednesday's US inflation data.",
+  "updated": "2026-12-22T07:53:00+00:00"
 }
