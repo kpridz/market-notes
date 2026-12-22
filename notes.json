@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "UK and European shares are higher this lunchtime: the FTSE 100 is up about 0.5% near a one-week high and Europe's STOXX 600 is up about 0.6%, led by banks, defence and energy firms after four straight days of gains on Wall Street. Technology is the weak spot, down about 1% in Europe, after the US House passed a bill restricting exports of advanced AI chips to China, which has threatened countermeasures. US futures are lower ahead of the 2:30pm open, with S&P 500 futures down about 0.2% and Nasdaq futures down roughly 1%. UK growth for the third quarter was revised down to 0.6%, and the pound is a little softer at around $1.27 to $1.28. That puts big US tech companies, a large part of US and global indices, under pressure going into today's session.",
-  "updated": "2026-12-22T13:55:00+00:00"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "Global shares went separate ways today. In the US, the S&P 500 was down about 0.8% and the tech-heavy Nasdaq about 1.5% by midday in New York, after US lawmakers approved a bill tightening exports of advanced AI chips to China; Nvidia fell around 4% and a wider index of chip shares dropped about 6%. Europe went the other way, with the FTSE 100 up about 0.5% and Germany's DAX and France's CAC each up about 0.6%. Oil jumped nearly 3% after attacks on Saudi energy facilities, lifting energy shares, while miners and Reckitt fell. For US and global share funds, which hold a lot of big US tech, the chip sell-off was the main drag today.",
+  "updated": "2026-12-22T18:58:00+00:00"
 }
