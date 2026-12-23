@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "Global shares went separate ways today. In the US, the S&P 500 was down about 0.8% and the tech-heavy Nasdaq about 1.5% by midday in New York, after US lawmakers approved a bill tightening exports of advanced AI chips to China; Nvidia fell around 4% and a wider index of chip shares dropped about 6%. Europe went the other way, with the FTSE 100 up about 0.5% and Germany's DAX and France's CAC each up about 0.6%. Oil jumped nearly 3% after attacks on Saudi energy facilities, lifting energy shares, while miners and Reckitt fell. For US and global share funds, which hold a lot of big US tech, the chip sell-off was the main drag today.",
-  "updated": "2026-12-22T18:58:00+00:00"
+  "date": "2026-12-23",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares slipped on Monday, ending a four-day winning run: the S&P 500 fell about 0.4% and the tech-heavy Nasdaq about 1.1%, as chipmakers sold off after the US House passed a bill restricting advanced chip exports to China and Nvidia's credit rating was cut. Overnight, Asia was mixed, with Japan's Nikkei lower on the same chip worries, while Hong Kong's Hang Seng rose around 2% and South Korea gained. Mood steadied a little after President Trump said he was not sure he would sign the bill, and Nasdaq futures edged up about 0.2%. Oil jumped nearly 4% on tanker attacks, keeping US bond yields near 5%. Today brings US inflation, growth and jobless figures, which could sway global and US shares.",
+  "updated": "2026-12-23T07:58:00Z"
 }
