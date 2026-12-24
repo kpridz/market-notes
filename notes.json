@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-23",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "Shares mostly rose on the last full trading day before Christmas. The FTSE 100 gained about 1% for a fifth straight rise, helped by a 7% jump in Imperial Brands after an improved takeover offer, and European shares also rose about 1%. Oil fell about 3% after President Trump said there was no immediate plan to attack Iran, which lifted most sectors but weighed on energy companies. In the US, shares were slightly higher by midday in New York, with the Nasdaq up about 0.4% as chip stocks steadied after Tuesday's fall. New figures showed US inflation running a little hotter than expected, keeping the 10-year US government bond yield just above 5%, a reminder that interest rates may stay high.",
-  "updated": "2026-12-23T18:56:00Z"
+  "date": "2026-12-24",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares rose on Wednesday, with the S&P 500 up about 0.8% and the tech-heavy Nasdaq up about 1.1%, led by chip makers such as Nvidia, which gained about 4.4%. The lift came from news that the US and China will extend their trade truce by six months, to 10 July. Asian markets mostly followed overnight, with Japan's Nikkei up about 0.5%, Taiwan up about 2%, Hong Kong up about 0.2% and Shanghai roughly flat. US stock futures edged slightly higher, while oil eased after President Trump said he had no immediate plan for new military action against Iran. US markets close early today and stay shut on Friday for Christmas, so trading is shortened ahead of the holiday.",
+  "updated": "2026-12-24T07:51:17Z"
 }
