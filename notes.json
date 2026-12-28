@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "London is shut today for the Boxing Day bank holiday, but European markets have reopened and are roughly flat, with the STOXX 600 up about 0.1% in thin trading. Energy shares are rising as oil edged up after fresh attacks on oil sites and tankers in the Middle East, while technology shares are down about 0.6%, led by chipmaker ASML. The drag is President Trump saying he will let a bill limiting China's access to advanced AI chips become law, reviving worries about the AI trade and US-China relations. US futures point to a weaker open at 2:30pm, with the S&P 500 down about 0.5% and the Nasdaq about 1%, as chip stocks slip and US strikes on targets in Havana add uncertainty.",
-  "updated": "2026-12-28T13:51:37Z"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "US shares were lower on Monday afternoon, with the S&P 500 down about 0.5% and the tech-heavy Nasdaq down about 0.9%. Chipmakers such as Nvidia and Micron fell after President Trump said he would let a law limiting sales of advanced AI chips to China take effect, and a US military strike on Cuba added to the cautious mood. European shares held up better, with the Euro Stoxx 50 up about 0.7% by mid-afternoon, while London stayed closed for the Boxing Day bank holiday. Brent oil slipped about 0.8%, the 10-year US Treasury yield held steady near 5% and the dollar was a little firmer. For global and US share funds, technology stocks were the main drag today.",
+  "updated": "2026-12-28T18:55:00Z"
 }
