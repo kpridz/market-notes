@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "UK shares were flat by midday as London reopened after Christmas, with the FTSE 100 near 10,940 after briefly nearing a one-year high early on, while Germany's DAX was little changed and France's CAC 40 slightly lower. Oil companies BP and Shell rose as Brent crude climbed to about $89 a barrel after reports that tankers hit mines in the Strait of Hormuz, while airlines fell on worries about fuel costs. US stock futures point to a slightly weaker open at 2:30pm, with S&P 500 futures down about 0.1% and Nasdaq futures lower, as travel and chip shares stay under pressure after US strikes on Cuba and ahead of Friday's new limits on chip sales to China. The 10-year US government bond yield rose to about 5.1%, its highest in nearly four weeks, which tends to weigh on share prices. The pound was slightly firmer early on at about $1.28.",
-  "updated": "2026-12-29T13:55:00+00:00"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "London's FTSE 100 edged up about 0.1% to extend its winning run to seven days, helped by oil companies such as BP as Brent crude held near $90 a barrel, while the FTSE 250 rose about 0.6%. In Europe, Germany's DAX gained about 0.2% and France's CAC 40 slipped about 0.1% in thin holiday trading. US shares were slightly lower in afternoon trading, with the S&P 500 down about 0.3% and the Nasdaq about 0.2%, as chip and AI stocks such as Micron and Alphabet weakened. A US 10-year government bond yield above 5% and unease over US strikes on Cuba kept buyers cautious. The pound eased slightly to about $1.276.",
+  "updated": "2026-12-29T18:55:00+00:00"
 }
