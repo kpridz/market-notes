@@ -1,7 +1,1 @@
-{
-  "date": "2026-12-30",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "US shares were little changed on Wednesday in thin holiday trading, with the S&P 500 up about 0.1% and the tech-heavy Nasdaq up about 0.2% in early trade. Investors were waiting for minutes from the Federal Reserve's December meeting, due at 7pm UK time, for clues on how fast US interest rates may rise in 2027. The 10-year US government bond yield stayed high at around 5.1%, which tends to weigh on big technology shares. In London the FTSE 100 closed almost flat at about 10,949, its eighth gain in a row, while German and French shares were slightly higher. Oil fell over 1% on expectations of plentiful supply next year, and the pound slipped to about $1.27 as the dollar stayed strong.",
-  "updated": "2026-12-30T18:51:33+00:00"
-}
+{"date": "2026-12-31", "slot": "am", "label": "8am, overnight", "text": "US shares fell for a third day running on Wednesday, with the S&P 500 and Nasdaq both down about 0.8%. Minutes from the US Federal Reserve's December meeting showed most officials worried about inflation, raising bets on another interest rate rise in January. Chip and AI stocks also slipped ahead of new US limits on chip sales to China that start this weekend, amid worries Beijing may hit back. Asian markets dipped in thin holiday trading, with Japan closed, Shanghai roughly flat and Hong Kong pointing lower, while oil rose almost 3% on reports the US may strike Iran again. US futures are about 0.1% lower for the last trading day of the year, so global and US shares may start a little softer.", "updated": "2026-12-31T07:51:09Z"}
