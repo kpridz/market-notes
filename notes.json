@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
-  "slot": "pm",
-  "label": "2pm",
-  "text": "London's FTSE 100 was roughly flat in a shortened New Year's Eve session, as gains for mining and oil companies offset falls elsewhere after copper jumped on new US tariffs and oil rose about 5% on reports of possible fresh US strikes on Iran. In Europe, France's CAC 40 opened about 0.6% lower in thin holiday trading, and Germany's market was closed. US stock futures were down about 0.5%, with Nasdaq futures off about 0.6%, after Fed minutes showed officials worried about inflation next year, raising talk of further rate rises. The pound was steady at about $1.27. Higher oil prices and rate worries are weighing on global and US shares on the last trading day of the year, though trading is light.",
-  "updated": "2026-12-31T13:55:00Z"
+  "slot": "eod",
+  "label": "End of day",
+  "text": "Global shares ended 2026 on a weak note. In New York, where trading runs until 9pm UK time, the S&P 500 was down about 1.2% and the tech-heavy Nasdaq about 1.4% by midday, after oil jumped around 6% on reports the US may strike Iran again. US 10-year bond yields climbed to about 5.2% as Fed minutes pointed to inflation worries and possible further rate rises, and tech shares fell the most. In London's short session the FTSE 100 edged up about 0.1%, helped by copper miners after a new 15% US tariff on refined copper, and finished the year up about 10%. US shares look set for only a single-digit gain in 2026, trailing the FTSE 100.",
+  "updated": "2026-12-31T18:56:00Z"
 }
