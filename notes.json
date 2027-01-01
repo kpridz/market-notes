@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "slot": "eod",
-  "label": "End of day",
-  "text": "Global shares ended 2026 on a weak note. In New York, where trading runs until 9pm UK time, the S&P 500 was down about 1.2% and the tech-heavy Nasdaq about 1.4% by midday, after oil jumped around 6% on reports the US may strike Iran again. US 10-year bond yields climbed to about 5.2% as Fed minutes pointed to inflation worries and possible further rate rises, and tech shares fell the most. In London's short session the FTSE 100 edged up about 0.1%, helped by copper miners after a new 15% US tariff on refined copper, and finished the year up about 10%. US shares look set for only a single-digit gain in 2026, trailing the FTSE 100.",
-  "updated": "2026-12-31T18:56:00Z"
+  "date": "2027-01-01",
+  "slot": "am",
+  "label": "8am, overnight",
+  "text": "US shares ended 2026 on a weak note, with the S&P 500 and Nasdaq each falling about 1% on New Year's Eve, a fourth losing day in a row. Chipmakers and other AI-linked companies led the drop, while oil jumped about 7% on fears of new US action against Iran, and the 10-year US government bond yield rose to around 5.2%, its highest year-end level since 1999. Even so, the S&P 500 finished 2026 up about 6% and the Nasdaq about 5%, their smallest yearly gains since 2022. US stock markets and futures are closed today for New Year's Day and reopen on Monday 4 January. That means no fresh moves for US and global shares until next week, with higher oil prices and interest rates the main worries going in.",
+  "updated": "2027-01-01T07:55:00+00:00"
 }
